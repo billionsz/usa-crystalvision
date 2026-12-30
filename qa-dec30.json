@@ -1,0 +1,37 @@
+{
+  "site": "usa-crystalvision",
+  "dashes": 0,
+  "em_dashes": 0,
+  "en_dashes": 0,
+  "spaced_hyphens": 0,
+  "banned_count": 0,
+  "banned_hits": [],
+  "missing_stops_count": 0,
+  "missing_stops_sample": [],
+  "prefix_dupes": [],
+  "excl_in_p": 0,
+  "missing_imgs": [],
+  "max_sibling_overlap": 9.72,
+  "sibling_overlaps": {
+    "crystal-vision": 4.11,
+    "us-crystalvision": 5.88,
+    "en-crystalvision": 9.72,
+    "eng-crystalvision": 7.1
+  },
+  "identical_sents": {
+    "crystal-vision": [
+      "what happens after i click the crystal vision glasses buy now button"
+    ],
+    "en-crystalvision": [
+      "regular price 7990pair today from 2295pair get your discounted offer now whats in the box",
+      "what happens after i click the crystal vision glasses buy now button",
+      "who is crystal vision glasses best for"
+    ],
+    "eng-crystalvision": [
+      "regular price 7990pair today from 2295pair get your discounted offer now whats in the box",
+      "what happens after i click the crystal vision glasses buy now button",
+      "who is crystal vision glasses best for"
+    ]
+  },
+  "word_count": 2242
+}
