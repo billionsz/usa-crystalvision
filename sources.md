@@ -33,3 +33,7 @@
 - Non-prescription convenience eyewear; does not replace an eye doctor visit or custom prescription for astigmatism or differing eye strengths.
 - Most first-time progressive wearers need a short adjustment window of one to two days (up to a few days) moving their eyes rather than tilting their head.
 - Direct USA pricing starts at $39.95 for 1 pair, $29.95/pair for 2 pairs, $24.95/pair for 3 pairs (free US shipping), and $22.95/pair for 4 pairs (free US shipping), with a 30-day return guarantee in original condition and packaging.
+
+## Dec 31 update (2026-12-31)
+- Title kept in USA Website format
+- Official/public review source: https://www.consumerhealthdigest.com/health-products/crystal-vision-glasses-review.html and official Crystal Vision testimonials
